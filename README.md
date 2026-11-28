@@ -125,15 +125,7 @@ NEXT_PUBLIC_BASE_PATH=/STARS npm run build
 
 ---
 
-## Deploy ke GitHub Pages
 
-Workflow `.github/workflows/deploy.yml` sudah tersedia dan otomatis berjalan setiap ada push ke branch `main`.
-
-1. Buka **Settings → Pages** pada repository GitHub.
-2. Pada **Build and deployment → Source**, pilih **GitHub Actions**.
-3. Pastikan workflow **Deploy STARS Celestial Codex to GitHub Pages** berjalan hingga status hijau, lalu buka `https://ryuuzev.github.io/STARS/`.
-
----
 
 ## Kredit Musik
 
